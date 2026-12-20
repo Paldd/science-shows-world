@@ -1,4 +1,4 @@
-﻿Дата проверки,ID,Город,Организатор,Программа,Мин,Валюта,Расчёт на 10 детей,Расчёт на 15 детей,Расчёт на 20 детей,Условия,Источник
+﻿Дата проверки,ID,Город,Организатор,Программа,Мин,Валюта,Расчёт на 10 участников,Расчёт на 15 участников,Расчёт на 20 участников,Условия,Источник
 2026-12-20,SCI-B87797B7,Detroit,Mad Science — Detroit,Basic,50–60,USD,379,409,459,Без дороги и комнаты. С 20 детей рекомендуют второго ведущего,https://detroit.madscience.org/parents-birthdayparties
 2026-12-20,SCI-B87797B7,Detroit,Mad Science — Detroit,Alchemist,55–65,USD,429,465,525,Без дороги и комнаты. С 20 детей рекомендуют второго ведущего,https://detroit.madscience.org/parents-birthdayparties
 2026-12-20,SCI-B87797B7,Detroit,Mad Science — Detroit,Wizard,60–75,USD,449,479,529,Без дороги и комнаты. С 20 детей рекомендуют второго ведущего,https://detroit.madscience.org/parents-birthdayparties
@@ -269,3 +269,16 @@
 2026-12-20,SCI-0B15F2D6,Montréal,Sciences en Folie / Mad Science Montréal,Réactions surprenantes,50,CAD,219,249,289,"Около 50 минут. Без налогов, выезда и опций. Диапазоны из формы заказа.",https://sciencesenfolie.ca/fr/party
 2026-12-20,SCI-0B15F2D6,Montréal,Sciences en Folie / Mad Science Montréal,Polymères,50,CAD,219,249,289,"Около 50 минут. Без налогов, выезда и опций. Диапазоны из формы заказа.",https://sciencesenfolie.ca/fr/party
 2026-12-20,SCI-0B15F2D6,Montréal,Sciences en Folie / Mad Science Montréal,Briques ludiques,50,CAD,219,249,,"Около 50 минут. Без налогов, выезда и опций. Диапазоны из формы заказа.",https://sciencesenfolie.ca/fr/party
+2026-12-20,SCI-F54AC909,Sacramento,Mad Science of Sacramento Valley,Birthday Party,45,USD,350,350,350,"Без дороги, чаевых и опций. Для 21–30 детей выделить до 90 минут.",https://sacramento.madscience.org/parents-birthdayparties
+2026-12-20,SCI-299CFE90,Москва,Экспериментаниум,Нитро · группа,40,RUB,21500,21500,21500,"Всего зрителей, включая взрослых. Отдельный заказ до 45 мест.",https://experimentanium.ru/show/nitro/
+2026-12-20,SCI-299CFE90,Москва,Экспериментаниум,Нитро · билеты,40,RUB,7500,11250,15000,"Всего зрителей, включая взрослых. Детям до 14 лет нужен взрослый с билетом.",https://experimentanium.ru/show/nitro/
+2026-12-20,SCI-299CFE90,Москва,Экспериментаниум,Тесла · группа,40,RUB,21500,21500,21500,"Всего зрителей, включая взрослых. Отдельный заказ до 45 мест.",https://experimentanium.ru/show/tesla/
+2026-12-20,SCI-299CFE90,Москва,Экспериментаниум,Тесла · билеты,40,RUB,7500,11250,15000,"Всего зрителей, включая взрослых. Детям до 14 лет нужен взрослый с билетом.",https://experimentanium.ru/show/tesla/
+2026-12-20,LX-CA-VAN-JOLLY,Metro Vancouver,Jolly Party Beans,Einstein Classic,60,CAD,364.99,364.99,464.99,В зоне обслуживания. С 16 детей два ведущих. Налоги уточняются.,https://jollypartybeans.ca/products/at-home-science-party-for-kids
+2026-12-20,LX-CA-VAN-JOLLY,Metro Vancouver,Jolly Party Beans,Einstein Awesome,75,CAD,449.99,449.99,549.99,В зоне обслуживания. С 16 детей два ведущих. Налоги уточняются.,https://jollypartybeans.ca/products/at-home-science-party-for-kids
+2026-12-20,LX-CA-VAN-JOLLY,Metro Vancouver,Jolly Party Beans,Einstein VIP,90,CAD,489.99,489.99,589.99,В зоне обслуживания. С 16 детей два ведущих. Налоги уточняются.,https://jollypartybeans.ca/products/at-home-science-party-for-kids
+2026-12-20,LX-CA-VAN-JOLLY,Metro Vancouver,Jolly Party Beans,Cosmic Classic,60,CAD,364.99,364.99,464.99,В зоне обслуживания. С 16 детей два ведущих. Налоги уточняются.,https://jollypartybeans.ca/products/at-home-cosmic-creations-party-for-kids
+2026-12-20,LX-CA-VAN-JOLLY,Metro Vancouver,Jolly Party Beans,Cosmic Awesome,75,CAD,449.99,449.99,549.99,В зоне обслуживания. С 16 детей два ведущих. Налоги уточняются.,https://jollypartybeans.ca/products/at-home-cosmic-creations-party-for-kids
+2026-12-20,LX-CA-VAN-JOLLY,Metro Vancouver,Jolly Party Beans,Cosmic VIP,90,CAD,489.99,489.99,589.99,В зоне обслуживания. С 16 детей два ведущих. Налоги уточняются.,https://jollypartybeans.ca/products/at-home-cosmic-creations-party-for-kids
+2026-12-20,LX-CA-VAN-JOLLY,Metro Vancouver,Jolly Party Beans,Slime Classic,60,CAD,354.99,354.99,454.99,В зоне обслуживания. С 16 детей два ведущих. Налоги уточняются.,https://jollypartybeans.ca/products/at-home-inside-out-slime-party-for-kids
+2026-12-20,LX-CA-VAN-JOLLY,Metro Vancouver,Jolly Party Beans,Slime Awesome,75,CAD,439.99,439.99,539.99,В зоне обслуживания. С 16 детей два ведущих. Налоги уточняются.,https://jollypartybeans.ca/products/at-home-inside-out-slime-party-for-kids
