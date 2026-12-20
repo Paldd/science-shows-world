@@ -1,5 +1,7 @@
 # Научные шоу мира
 
+[Обновлённый указатель · 815 карточек](https://paldd.github.io/science-shows-world/directory.html) на 20.12.2026 · [CSV](directory.csv). Ниже доступен подробный архив ноября.
+
 [Открыть каталог с поиском](https://paldd.github.io/science-shows-world/) · [Excel](https://paldd.github.io/science-shows-world/science-shows-world.xlsx) · [CSV](https://paldd.github.io/science-shows-world/science-shows-world.csv) · [JSON](https://paldd.github.io/science-shows-world/catalog.json)
 
 Выпуск b50 от 30 ноября 2026 года. В каталоге 748 карточек из 116 стран и территорий, 2 736 вариантов программ и 2 853 ценовых позиции. Среди карточек есть филиалы, площадки, смежные занятия и архивные события. Для 502 карточек изучены первичные описания программ. Охват неполный.
