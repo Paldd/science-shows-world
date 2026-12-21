@@ -1,6 +1,6 @@
 # Научные шоу мира
 
-[Обновлённый указатель · 886 карточек](https://paldd.github.io/science-shows-world/directory.html) на 20.12.2026 · [CSV](directory.csv). Ниже доступен подробный архив ноября.
+[Обновлённый указатель · 888 карточек](https://paldd.github.io/science-shows-world/directory.html) на 20.12.2026 · [CSV](directory.csv). Ниже доступен подробный архив ноября.
 
 [Открыть каталог с поиском](https://paldd.github.io/science-shows-world/) · [Excel](https://paldd.github.io/science-shows-world/science-shows-world.xlsx) · [CSV](https://paldd.github.io/science-shows-world/science-shows-world.csv) · [JSON](https://paldd.github.io/science-shows-world/catalog.json)
 
